@@ -1,3 +1,9 @@
+## Version 3.1.2 (March 20, 2018)
+
+* read_binary_DMT: Removed diagnostic routines that detected and attempted to correct corrupted particle slices
+* Transferred most of the repository's documentation over to the wiki
+
+
 ## Version 3.1.1 (February 26, 2018)
 
 * sizeDist: Added support for adjusting the TAS when NaN values are encountered
