@@ -1,3 +1,17 @@
+## Version 3.2 (Feb 13, 2019)
+This update drastically reduces the size of netCDF files and contains bug fixes and enhancements.
+* **read\_binary\_SPEC:** Compression of netCDF file variables
+* **imgProc\_sm:** Compression of netCDF file variables
+* **imgProc\_sm:** Added GCPEx-specific CIP time offset correction for many flights
+* **imgProc\_sm:** GCPEx CIP corrupt record identification/removal now the default
+* **imgProc\_sm:** Added computation of inter-arrival time for first particle in each CIP/PIP buffer
+* **sizeDist:** Compression of netCDF file variables
+* **sizeDist:** More robust detection of particles spanning multiple days
+* **sizeDist:** Improved detection of first particle for each second of flight if corrupted particles are present
+* **sizeDist:** Modified particle length/width precision for use in some Dmax definitions
+* **sizeDist:** Improved detection of the end of particle-specific data
+* **sizeDist:** Fixed data structure of 3 variables during netCDF export
+
 ## Version 3.1.2 (March 20, 2018)
 
 * read_binary_DMT: Removed diagnostic routines that detected and attempted to correct corrupted particle slices
