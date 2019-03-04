@@ -1,3 +1,9 @@
+## Version 3.2.1 (Mar 4, 2019)
+This update fixes a couple of helper scripts in the minimal_working_example directory, and fixes a bug regarding how area-equivalent diameter SDs are computed.
+* Updated a couple of helper scripts that weren’t executing properly from the last software update
+* Updated README file w/ revised developer list and reference to CGAL dependency
+* **sizeDist:** Fixed area-equivalent SD calculation
+
 ## Version 3.2 (Feb 13, 2019)
 This update drastically reduces the size of netCDF files and contains bug fixes and enhancements.
 * **read\_binary\_SPEC:** Compression of netCDF file variables
