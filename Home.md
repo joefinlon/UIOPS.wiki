@@ -4,8 +4,9 @@ This is the software developed in University of Illinois at Urbana-Champaign and
 
 ## Current Developers & Contributers
 
-Joe Finlon (finlon2@illinois.edu)  
-Dan Stechman (stechma2@illinois.edu)  
+Joe Finlon (jfinlon@uw.edu)  
+Wei Wu (weiwu@ou.edu)  
+Dan Stechman (stechman@ou.edu)  
 Adam Majewski (amajewsk@uwyo.edu)  
 
 ## Dependencies
