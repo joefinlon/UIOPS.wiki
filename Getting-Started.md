@@ -30,7 +30,7 @@ The _imgProc_sm_ script parses an image record to compute various size, morpholo
 **projectName:** Insert an empty string if you haven't added modified probe presets specific to a field project  
 **iRectEllipse:** 0 - Do not process rectangle/ellipse fit dimensions; 1 - Process this info  
 **iCalcAllDiodeStats:** 0 - Do not save diode stats for every particle (large files); 1 - Save  
-**flightFilename:** Only needed for SPEC probes; requires netCDF file generated from formatFlightData script  
+**flightFilename:** Only needed for SPEC probes; requires netCDF file with variables *Time* (numbers formatted in HHMMSS, with a value of zero denoting 00 UTC) and *TAS* (true airspeed in m/s)  
 
 ## Analyzing Inter-arrival Times
 
